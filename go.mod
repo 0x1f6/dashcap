@@ -5,7 +5,7 @@ go 1.25.6
 require (
 	github.com/coreos/go-systemd/v22 v22.7.0
 	github.com/google/gopacket v1.1.19
-	github.com/klauspost/compress v1.18.4
+	github.com/klauspost/compress v1.18.6
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/sys v0.41.0
 	gopkg.in/yaml.v3 v3.0.1
